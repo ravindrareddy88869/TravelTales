@@ -30,7 +30,7 @@ public class PaymentController
 					"odAI0pOdCMMHHIM08JqVoiaB");
 
 			JSONObject orderRequest = new JSONObject();
-			orderRequest.put("amount",100);
+			orderRequest.put("amount",99000);
 			orderRequest.put("currency","INR");
 			orderRequest.put("receipt", "receipt#1");
 			JSONObject notes = new JSONObject();
