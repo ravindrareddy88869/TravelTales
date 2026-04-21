@@ -71,10 +71,10 @@ textarea {
 	<form action="update-profile" method="post">
 		<h1>Update profile:</h1>
 		<label>Name:</label>
-		<input type="text" name="name">
+		<input required type="text" name="name">
 		<br><br>
 		<label>Password:</label>
-		<input type="password" name="password">
+		<input required type="password" name="password">
 		<br><br>
 		<label>Gender:</label>
 		<input type="radio" name="gender" value="male" >Male
@@ -82,7 +82,7 @@ textarea {
 		<input type="radio" name="gender" value="other" >Other
 		<br><br>
 		<label>Mobile Number:</label>
-		<input type="text" name="phone">
+		<input required type="text" name="phone">
 		<br><br>
 		<label>Address:</label>
 		<textarea name="address"></textarea>

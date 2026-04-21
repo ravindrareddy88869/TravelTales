@@ -15,14 +15,12 @@ public class FollowersServiceImplementation implements FollowersService
 		super();
 		this.folrepo = folrepo;
 	}
-
 	@Override
 	public String addFollower(Followers fol) 
 	{
 		folrepo.save(fol);
 		return "follower created and saved";
 	}
-
 	@Override
 	public boolean emailExists(String email) 
 	{
@@ -35,7 +33,6 @@ public class FollowersServiceImplementation implements FollowersService
 			return false;
 		}
 	}
-
 	@Override
 	public boolean checkUser(String email, String password) 
 	{
@@ -51,14 +48,12 @@ public class FollowersServiceImplementation implements FollowersService
 			return false;
 		}
 	}
-
 	@Override
 	public List<Followers> getAllFollowersInfo() 
 	{
 		List<Followers> fol=folrepo.findAll();
 		return fol;
 	}
-
 	@Override
 	public boolean deleteFollower(int id) 
 	{
@@ -72,7 +67,6 @@ public class FollowersServiceImplementation implements FollowersService
 			return false;
 		}
 	}
-
 	@Override
 	public Followers getFollower(String email) 
 	{
@@ -85,7 +79,6 @@ public class FollowersServiceImplementation implements FollowersService
 	{
 		folrepo.save(fol);
 	}
-
 	@Override
 	public void updateFollowers(Followers foll, String email) 
 	{

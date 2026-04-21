@@ -11,7 +11,7 @@
 	<groupId>com.movieflix</groupId>
 	<artifactId>TravelTales</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>TravelTales</name>
+	<name>movieFlix</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
@@ -42,7 +42,6 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
 		</dependency>
-
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-devtools</artifactId>
@@ -64,9 +63,7 @@
 			<artifactId>razorpay-java</artifactId>
 			<version>1.4.6</version> 
 		</dependency>
-
 	</dependencies>
-
 	<build>
 		<plugins>
 			<plugin>
@@ -75,5 +72,4 @@
 			</plugin>
 		</plugins>
 	</build>
-
 </project>
